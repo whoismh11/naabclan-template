@@ -11,6 +11,7 @@
 @font-face {
 	font-family: 'Helvetica';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 400;
 	src: url('../fonts/Helvetica/cyrillic.woff2') format('woff2');
 	unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
@@ -22,6 +23,7 @@
 @font-face {
 	font-family: 'Helvetica';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 400;
 	src: url('../fonts/Helvetica/latin-ext.woff2') format('woff2');
 	unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
@@ -33,19 +35,21 @@
 @font-face {
 	font-family: 'Helvetica';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 400;
 	src: url('../fonts/Helvetica/latin.woff2') format('woff2');
 	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 
-/* cyrillic-ext */
+/* cyrillic-ext (self-hosted fallback: local file, no third-party request) */
 
 @font-face {
 	font-family: 'Trebuchet MS';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 400;
-	src: url(https://fonts.gstatic.com/l/font?kit=5h1diZ4yJ3MPiLu-OzLLCj-qB25M&skey=7e071cef4f2cf8ce) format('woff2');
+	src: url('../fonts/Trebuchet MS/cyrillic.woff2') format('woff2');
 	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 
@@ -55,19 +59,21 @@
 @font-face {
 	font-family: 'Trebuchet MS';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 400;
 	src: url('../fonts/Trebuchet MS/cyrillic.woff2') format('woff2');
 	unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 
 
-/* greek-ext */
+/* greek-ext (self-hosted fallback: local file, no third-party request) */
 
 @font-face {
 	font-family: 'Trebuchet MS';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 400;
-	src: url(https://fonts.gstatic.com/l/font?kit=5h1diZ4yJ3MPiLu-OzLLCj-qBm5M&skey=7e071cef4f2cf8ce) format('woff2');
+	src: url('../fonts/Trebuchet MS/greek.woff2') format('woff2');
 	unicode-range: U+1F00-1FFF;
 }
 
@@ -77,6 +83,7 @@
 @font-face {
 	font-family: 'Trebuchet MS';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 400;
 	src: url('../fonts/Trebuchet MS/greek.woff2') format('woff2');
 	unicode-range: U+0370-03FF;
@@ -88,6 +95,7 @@
 @font-face {
 	font-family: 'Trebuchet MS';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 400;
 	src: url('../fonts/Trebuchet MS/latin-ext.woff2') format('woff2');
 	unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
@@ -99,19 +107,21 @@
 @font-face {
 	font-family: 'Trebuchet MS';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 400;
 	src: url('../fonts/Trebuchet MS/latin.woff2') format('woff2');
 	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 
-/* cyrillic-ext */
+/* cyrillic-ext (self-hosted fallback: local file, no third-party request) */
 
 @font-face {
 	font-family: 'Trebuchet MS';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 700;
-	src: url(https://fonts.gstatic.com/l/font?kit=5h1CiZ4yJ3MPiLu-OzLLCj-isUtZrVHu&skey=3f0797581a987e40) format('woff2');
+	src: url('../fonts/Trebuchet MS/cyrillic700.woff2') format('woff2');
 	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 
@@ -121,19 +131,21 @@
 @font-face {
 	font-family: 'Trebuchet MS';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 700;
 	src: url('../fonts/Trebuchet MS/cyrillic700.woff2') format('woff2');
 	unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 
 
-/* greek-ext */
+/* greek-ext (self-hosted fallback: local file, no third-party request) */
 
 @font-face {
 	font-family: 'Trebuchet MS';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 700;
-	src: url(https://fonts.gstatic.com/l/font?kit=5h1CiZ4yJ3MPiLu-OzLLCj-isUtZrFHu&skey=3f0797581a987e40) format('woff2');
+	src: url('../fonts/Trebuchet MS/greek700.woff2') format('woff2');
 	unicode-range: U+1F00-1FFF;
 }
 
@@ -143,6 +155,7 @@
 @font-face {
 	font-family: 'Trebuchet MS';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 700;
 	src: url('../fonts/Trebuchet MS/greek700.woff2') format('woff2');
 	unicode-range: U+0370-03FF;
@@ -154,6 +167,7 @@
 @font-face {
 	font-family: 'Trebuchet MS';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 700;
 	src: url('../fonts/Trebuchet MS/latin-ext700.woff2') format('woff2');
 	unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
@@ -165,46 +179,20 @@
 @font-face {
 	font-family: 'Trebuchet MS';
 	font-style: normal;
+	font-display: swap;
 	font-weight: 700;
 	src: url('../fonts/Trebuchet MS/latin700.woff2') format('woff2');
 	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 
-/* Facon */
+/* Facon (single variable-weight face; one file, no duplicates) */
 
 @font-face {
 	font-family: Facon;
 	font-style: normal;
-	font-weight: bold;
-	src: url('../fonts/Facon/facon.ttf') format('truetype');
-}
-
-@font-face {
-	font-family: Facon;
-	font-style: normal;
-	font-weight: 500;
-	src: url('../fonts/Facon/facon.ttf') format('truetype');
-}
-
-@font-face {
-	font-family: Facon;
-	font-style: normal;
-	font-weight: 300;
-	src: url('../fonts/Facon/facon.ttf') format('truetype');
-}
-
-@font-face {
-	font-family: Facon;
-	font-style: normal;
-	font-weight: 200;
-	src: url('../fonts/Facon/facon.ttf') format('truetype');
-}
-
-@font-face {
-	font-family: Facon;
-	font-style: normal;
-	font-weight: normal;
+	font-display: swap;
+	font-weight: 100 900;
 	src: url('../fonts/Facon/facon.ttf') format('truetype');
 }
 
@@ -214,6 +202,7 @@
 @font-face {
 	font-family: IRANSans;
 	font-style: normal;
+	font-display: swap;
 	font-weight: bold;
 	src: url('../fonts/IRANSans/eot/IRANSansWeb_Bold.eot');
 	src: url('../fonts/IRANSans/eot/IRANSansWeb_Bold.eot?#iefix') format('embedded-opentype'),
@@ -228,6 +217,7 @@
 @font-face {
 	font-family: IRANSans;
 	font-style: normal;
+	font-display: swap;
 	font-weight: 500;
 	src: url('../fonts/IRANSans/eot/IRANSansWeb_Medium.eot');
 	src: url('../fonts/IRANSans/eot/IRANSansWeb_Medium.eot?#iefix') format('embedded-opentype'),
@@ -242,6 +232,7 @@
 @font-face {
 	font-family: IRANSans;
 	font-style: normal;
+	font-display: swap;
 	font-weight: 300;
 	src: url('../fonts/IRANSans/eot/IRANSansWeb_Light.eot');
 	src: url('../fonts/IRANSans/eot/IRANSansWeb_Light.eot?#iefix') format('embedded-opentype'),
@@ -256,6 +247,7 @@
 @font-face {
 	font-family: IRANSans;
 	font-style: normal;
+	font-display: swap;
 	font-weight: 200;
 	src: url('../fonts/IRANSans/eot/IRANSansWeb_UltraLight.eot');
 	src: url('../fonts/IRANSans/eot/IRANSansWeb_UltraLight.eot?#iefix') format('embedded-opentype'),
@@ -270,6 +262,7 @@
 @font-face {
 	font-family: IRANSans;
 	font-style: normal;
+	font-display: swap;
 	font-weight: normal;
 	src: url('../fonts/IRANSans/eot/IRANSansWeb.eot');
 	src: url('../fonts/IRANSans/eot/IRANSansWeb.eot?#iefix') format('embedded-opentype'),
@@ -297,6 +290,20 @@ html {
 	scroll-behavior: smooth;
 }
 
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+}
+
 body {
 	background: linear-gradient(-45deg, #13333B, #080D0F, #13333B, #080D0F, #13333B, #080D0F);
 	background-size: 400% 200%;
@@ -305,12 +312,47 @@ body {
 	height: 100%;
 	width: 100%;
 	min-height: 100%;
-	min-width: 100%;
 	margin: 0;
 	padding: 0;
+	overflow-x: hidden;
 	font-size: 18px;
+	line-height: 1.6;
 	color: #CACACA;
 	text-shadow: 0 0 12px rgba(0, 0, 0, 0.5);
+	cursor: default;
+}
+
+/* Screen-reader only text + skip link */
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+.skip-link {
+	position: absolute;
+	top: -60px;
+	left: 12px;
+	z-index: 100000;
+	padding: 10px 16px;
+	background: #348194;
+	color: #080D0F;
+	font-weight: bold;
+	border-radius: 0 0 8px 8px;
+	text-shadow: none;
+	transition: top 0.2s ease-in-out;
+}
+
+.skip-link:focus {
+	top: 0;
+	color: #080D0F;
+	opacity: 1;
 }
 
 h1,
@@ -357,9 +399,13 @@ a:focus {
 	color: #348194;
 }
 
-::-moz-selection {
-	background-color: #348194;
-	color: #080D0F;
+a:focus-visible,
+button:focus-visible,
+.nav-collapse:focus-visible,
+#scrolltop:focus-visible {
+	outline: 2px solid #5894A3;
+	outline-offset: 2px;
+	opacity: 1;
 }
 
 ::selection {
@@ -369,17 +415,18 @@ a:focus {
 
 ul,
 ol {
-	margin: auto;
-	padding: auto;
+	margin: 0;
+	padding: 0;
 	list-style: none;
 }
 
 img {
-	pointer-events: none;
+	max-width: 100%;
+	height: auto;
 }
 
 .persian {
-	font-family: IRANSans;
+	font-family: IRANSans, sans-serif;
 	direction: rtl;
 }
 
@@ -405,11 +452,16 @@ img {
 	padding-bottom: 120px;
 }
 
+.hm-padding {
+	padding-top: 120px;
+	padding-bottom: 60px;
+}
+
 
 /* -- Section Header -- */
 
 .section-header {
-	font-family: Facon;
+	font-family: Facon, sans-serif;
 	position: relative;
 	margin-bottom: 60px;
 }
@@ -476,6 +528,13 @@ img {
 	text-align: center;
 	position: relative;
 	margin: 70px 70px;
+	max-width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+	.members {
+		max-width: 90%;
+	}
 }
 
 .members-solo {
@@ -495,6 +554,36 @@ img {
 	border-radius: 50%;
 	margin-bottom: 20px;
 	z-index: 11;
+	padding: 1px;
+	background: #080D0F;
+	overflow: hidden;
+	isolation: isolate;
+	box-shadow: 0 0 14px rgba(52, 129, 148, 0.45), inset 0 0 8px rgba(0, 0, 0, 0.6);
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+	border: 2px solid rgba(52, 129, 148, 0.4);
+}
+
+.members-img::before {
+	content: "";
+	position: absolute;
+	inset: -20%;
+	z-index: 0;
+	background: conic-gradient(from 0deg,
+		transparent 0deg,
+		rgba(52, 129, 148, 0.9) 18deg,
+		#cdf6ff 38deg,
+		rgba(52, 129, 148, 0.9) 58deg,
+		transparent 88deg,
+		transparent 178deg,
+		rgba(52, 129, 148, 0.9) 198deg,
+		#ffffff 218deg,
+		rgba(52, 129, 148, 0.9) 238deg,
+		transparent 268deg);
+	animation: ring-spin 6s linear infinite;
+	transform: translateZ(0);
+	will-change: transform;
+	backface-visibility: hidden;
+	pointer-events: none;
 }
 
 .members-img>img {
@@ -504,8 +593,35 @@ img {
 	text-align: center;
 	border-radius: 50%;
 	background-color: #080D0F;
-	border: 5px double #348194;
-	box-shadow: 0 0 6px rgba(52, 129, 148, 0.7);
+	border: 4px solid #080D0F;
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	position: relative;
+	z-index: 1;
+}
+
+.members a:hover .members-img,
+.members a:focus-visible .members-img,
+.members-img:hover {
+	transform: scale(1.045);
+	box-shadow: 0 0 30px rgba(52, 129, 148, 0.8), inset 0 0 8px rgba(0, 0, 0, 0.6);
+}
+
+/* Hover = overdrive: faster beam + harder flicker */
+.members a:hover .members-img::before,
+.members a:focus-visible .members-img::before,
+.members-img:hover::before {
+	animation-duration: 2.5s;
+}
+
+@keyframes ring-spin {
+	from { transform: translateZ(0) rotate(0deg); }
+	to   { transform: translateZ(0) rotate(360deg); }
+}
+
+.members a:hover {
+	opacity: initial;
 }
 
 .members .overlay {
@@ -577,9 +693,12 @@ img {
 }
 
 
-/* -- Buttons -- */
+/* -- Buttons (works for <button> and <a>) -- */
 
 .buttons {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
 	margin: 0 20px 20px;
 	padding: 40px 20px;
 	height: 200px;
@@ -589,8 +708,7 @@ img {
 	background-repeat: no-repeat;
 	color: #348194;
 	box-shadow: 1px 1px 1px #348194;
-	outline: none;
-	border: none;
+	border: 1px solid rgba(52, 129, 148, 0.4);
 	border-radius: 50%;
 	font-weight: bold;
 	font-size: 130%;
@@ -598,10 +716,23 @@ img {
 	text-transform: uppercase;
 	-webkit-transition: 0.2s ease-in-out;
 	transition: 0.2s ease-in-out;
+	vertical-align: middle;
 }
 
-.buttons:hover {
+.buttons:hover,
+.buttons:focus-visible {
 	box-shadow: 0 0 34px #348194;
+	color: #5894A3;
+	opacity: 1;
+}
+
+@media screen and (max-width: 560px) {
+	.buttons {
+		height: 150px;
+		width: 150px;
+		font-size: 105%;
+		margin: 0 10px 20px;
+	}
 }
 
 
@@ -666,10 +797,11 @@ img {
 	transition: 0.2s ease-in-out;
 	cursor: pointer;
 	z-index: 9999;
+	border: unset;
 }
 
 #scrolltop:after {
-	font-family: "Font Awesome 5 Free";
+	font-family: "Font Awesome 6 Free", "Font Awesome 5 Free", sans-serif;
 	font-weight: 900;
 	content: "\f102";
 }
@@ -678,8 +810,6 @@ img {
 	opacity: 1;
 	-webkit-transition: 0.2s opacity;
 	transition: 0.2s opacity;
-	filter: "alpha(opacity=100)";
-	-ms-filter: "alpha(opacity=100)";
 	box-shadow: 0 0 10px #348194;
 }
 
@@ -747,16 +877,19 @@ img {
 @-webkit-keyframes preload {
 	0% {
 		-webkit-transform: scale(0);
+		-ms-transform: scale(0);
 		transform: scale(0);
 	}
 
 	50% {
 		-webkit-transform: scale(1);
+		-ms-transform: scale(1);
 		transform: scale(1);
 	}
 
 	100% {
 		-webkit-transform: scale(0);
+		-ms-transform: scale(0);
 		transform: scale(0);
 	}
 }
@@ -764,16 +897,19 @@ img {
 @keyframes preload {
 	0% {
 		-webkit-transform: scale(0);
+		-ms-transform: scale(0);
 		transform: scale(0);
 	}
 
 	50% {
 		-webkit-transform: scale(1);
+		-ms-transform: scale(1);
 		transform: scale(1);
 	}
 
 	100% {
 		-webkit-transform: scale(0);
+		-ms-transform: scale(0);
 		transform: scale(0);
 	}
 }
@@ -799,16 +935,11 @@ img {
 }
 
 
-/* -- Selection -- */
+/* -- Selection (single definition) -- */
 
 ::-moz-selection {
 	background-color: #348194;
-	color: #000000;
-}
-
-::selection {
-	background-color: #348194;
-	color: #000000;
+	color: #080D0F;
 }
 
 
@@ -938,7 +1069,7 @@ img {
 	text-transform: uppercase;
 	padding: 5px;
 	font-size: 18px;
-	font-family: 'Oswald', sans-serif;
+	font-family: inherit;
 	-webkit-transition: all 0.8s;
 	transition: all 0.8s;
 	opacity: 0.5;
@@ -964,6 +1095,37 @@ img {
 }
 
 .sticky-icon a:hover i {
+	transform: rotate(360deg);
+	background-color: #348194;
+}
+
+.aparat-icon {
+	width: 1em;
+	height: 1em;
+	fill: currentColor;
+	vertical-align: -0.125em;
+	flex-shrink: 0;
+}
+
+svg.aparat-icon.fa-lg {
+	font-size: 1.25em;
+	vertical-align: -0.2em;
+}
+
+.sticky-icon a svg.aparat-icon {
+	height: 32px;
+	width: 32px;
+	padding: 7px;
+	background-color: #348194;
+	color: #080D0F;
+	border-radius: 50%;
+	margin-right: 8px;
+	vertical-align: middle;
+	-webkit-transition: all 0.5s;
+	transition: all 0.5s;
+}
+
+.sticky-icon a:hover svg.aparat-icon {
 	transform: rotate(360deg);
 	background-color: #348194;
 }
@@ -1094,7 +1256,7 @@ img {
 	}
 
 	.has-dropdown>a:before {
-		font-family: 'FontAwesome';
+		font-family: 'FontAwesome', 'Font Awesome 6 Free', sans-serif;
 		content: "\f054";
 		font-size: 6px;
 		margin-left: 6px;
@@ -1126,6 +1288,7 @@ img {
 	.main-nav>.has-dropdown>.dropdown {
 		top: 100%;
 		right: 50%;
+		border-radius: 6px;
 	}
 
 	.main-nav>.has-dropdown>.dropdown .dropdown.dropdown-left {
@@ -1227,7 +1390,7 @@ img {
 
 	.has-dropdown>a:after {
 		content: "\f054";
-		font-family: 'FontAwesome';
+		font-family: 'FontAwesome', 'Font Awesome 6 Free', sans-serif;
 		float: right;
 		-webkit-transition: 0.2s -webkit-transform;
 		transition: 0.2s transform;
@@ -1260,17 +1423,21 @@ img {
 }
 
 
-/* -- nav btn collapse -- */
+/* -- nav btn collapse (accessible <button>) -- */
 
 .nav-collapse {
 	position: relative;
 	float: right;
-	width: 40px;
-	height: 40px;
+	width: 44px;
+	height: 44px;
 	margin-top: 5px;
 	margin-right: 5px;
+	padding: 0;
 	cursor: pointer;
 	z-index: 99999;
+	background: transparent;
+	border: 1px solid transparent;
+	border-radius: 6px;
 }
 
 .nav-collapse span {
@@ -1339,31 +1506,37 @@ img {
 @-webkit-keyframes bounce-animation {
 	16.65% {
 		-webkit-transform: translateY(8px);
+		-ms-transform: translateY(8px);
 		transform: translateY(8px);
 	}
 
 	33.3% {
 		-webkit-transform: translateY(-6px);
+		-ms-transform: translateY(-6px);
 		transform: translateY(-6px);
 	}
 
 	49.95% {
 		-webkit-transform: translateY(4px);
+		-ms-transform: translateY(4px);
 		transform: translateY(4px);
 	}
 
 	66.6% {
 		-webkit-transform: translateY(-2px);
+		-ms-transform: translateY(-2px);
 		transform: translateY(-2px);
 	}
 
 	83.25% {
 		-webkit-transform: translateY(1px);
+		-ms-transform: translateY(1px);
 		transform: translateY(1px);
 	}
 
 	100% {
 		-webkit-transform: translateY(0);
+		-ms-transform: translateY(0);
 		transform: translateY(0);
 	}
 }
@@ -1371,31 +1544,37 @@ img {
 @keyframes bounce-animation {
 	16.65% {
 		-webkit-transform: translateY(8px);
+		-ms-transform: translateY(8px);
 		transform: translateY(8px);
 	}
 
 	33.3% {
 		-webkit-transform: translateY(-6px);
+		-ms-transform: translateY(-6px);
 		transform: translateY(-6px);
 	}
 
 	49.95% {
 		-webkit-transform: translateY(4px);
+		-ms-transform: translateY(4px);
 		transform: translateY(4px);
 	}
 
 	66.6% {
 		-webkit-transform: translateY(-2px);
+		-ms-transform: translateY(-2px);
 		transform: translateY(-2px);
 	}
 
 	83.25% {
 		-webkit-transform: translateY(1px);
+		-ms-transform: translateY(1px);
 		transform: translateY(1px);
 	}
 
 	100% {
 		-webkit-transform: translateY(0);
+		-ms-transform: translateY(0);
 		transform: translateY(0);
 	}
 }
@@ -1418,4 +1597,72 @@ img {
 	height: 100%;
 	border: 2px solid #348194;
 	box-shadow: 0 0 34px rgba(52, 129, 148, 0.7);
+	background: #080D0F;
+}
+
+
+/* -- Responsive headings -- */
+
+@media screen and (max-width: 768px) {
+	h1 {
+		font-size: 38px;
+	}
+
+	h2 {
+		font-size: 28px;
+	}
+
+	body {
+		font-size: 16px;
+	}
+
+	.section-header img {
+		height: 60px;
+	}
+}
+
+
+/* -- 404 Not Found -- */
+
+#not-found .title {
+	font-size: clamp(72px, 18vw, 140px);
+	line-height: 1;
+	color: #CACACA;
+}
+
+.not-found-inner {
+	display: block;
+}
+
+.not-found-box {
+	text-align: center;
+}
+
+.not-found-lead {
+	font-size: 20px;
+	display: block !important;
+	text-align: center;
+	color: #CACACA !important;
+}
+
+.not-found-text {
+	margin-top: 12px;
+	display: block !important;
+	text-align: center;
+	color: #CACACA !important;
+}
+
+.not-found-action {
+	margin-top: 24px;
+	display: block !important;
+	text-align: center;
+}
+
+.buttons-pill {
+	height: auto;
+	width: auto;
+	border-radius: 999px;
+	padding: 14px 34px;
+	font-size: 18px;
+	margin-top: 20px;
 }
