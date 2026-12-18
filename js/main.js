@@ -55,6 +55,32 @@
 		smoothScrollTo($target.offset().top);
 	}
 
+	// Close the mobile menu (also resets the dropdown state)
+	function closeMobileNav() {
+		$('#nav').removeClass('open');
+		$('#nav .nav-collapse').attr('aria-expanded', 'false');
+		$('.has-dropdown').removeClass('open-drop');
+		$('.has-dropdown > a').attr('aria-expanded', 'false');
+	}
+
+	// Mobile dropdown: only intercept on small screens so desktop
+	// hover + parent-link navigation keeps working. Bound before the
+	// smooth-scroll handler and stops its propagation on first tap,
+	// so the first tap only opens the submenu (menu stays open);
+	// the second tap follows the link and closes the menu.
+	$('.has-dropdown > a').on('click', function(e) {
+		if (window.innerWidth < 768) {
+			var $parent = $(this).parent();
+			if (!$parent.hasClass('open-drop')) {
+				e.preventDefault();
+				e.stopImmediatePropagation();
+				$parent.addClass('open-drop');
+				$(this).attr('aria-expanded', 'true');
+			}
+			// Second tap (already open) follows the link normally
+		}
+	});
+
 	// Smooth scroll for in-page anchors (guard against missing targets)
 	$("#nav .main-nav a[href^='#']").on('click', function(e) {
 		var hash = this.hash;
@@ -68,9 +94,7 @@
 		}
 		e.preventDefault();
 		scrollToTarget($target);
-		// Close mobile menu after navigation
-		$('#nav').removeClass('open');
-		$('#nav .nav-collapse').attr('aria-expanded', 'false');
+		closeMobileNav();
 	});
 
 	$('#scrolltop').on('click', function() {
@@ -87,35 +111,29 @@
 
 	// Close mobile nav with Escape, on link click, or on outside click
 	$(document).on('keydown', function(e) {
-		if (e.key === 'Escape') {
-			$('#nav').removeClass('open');
-			$('#nav .nav-collapse').attr('aria-expanded', 'false');
+		if (e.key === 'Escape' && $('#nav').hasClass('open')) {
+			closeMobileNav();
+			$('#nav .nav-collapse').focus();
 		}
 	});
 	$("#nav .main-nav a").on('click', function() {
 		// Non-hash links (page navigation): just close the mobile menu
 		if (this.hash === '' || $(this.hash).length === 0) {
-			$('#nav').removeClass('open');
-			$('#nav .nav-collapse').attr('aria-expanded', 'false');
+			closeMobileNav();
 		}
 	});
 	$(document).on('click', function(e) {
 		if (!$(e.target).closest('#nav').length) {
-			$('#nav').removeClass('open');
-			$('#nav .nav-collapse').attr('aria-expanded', 'false');
+			closeMobileNav();
 		}
 	});
 
-	// Mobile dropdown: only intercept on small screens so desktop
-	// hover + parent-link navigation keeps working
-	$('.has-dropdown > a').on('click', function(e) {
-		if (window.innerWidth < 768) {
-			var $parent = $(this).parent();
-			if (!$parent.hasClass('open-drop')) {
-				e.preventDefault();
-				$parent.addClass('open-drop');
-			}
-			// Second tap (already open) follows the link normally
+	// Keep aria-expanded in sync while keyboard focus is inside the dropdown
+	$('.has-dropdown').on('focusin', function() {
+		$(this).children('a').attr('aria-expanded', 'true');
+	}).on('focusout', function(e) {
+		if (!$.contains(this, e.relatedTarget)) {
+			$(this).children('a').attr('aria-expanded', 'false');
 		}
 	});
 

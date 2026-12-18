@@ -49,7 +49,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 400;
-	src: url('../fonts/Trebuchet MS/cyrillic.woff2') format('woff2');
+	src: url('../fonts/trebuchet-ms/cyrillic.woff2') format('woff2');
 	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 
@@ -61,7 +61,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 400;
-	src: url('../fonts/Trebuchet MS/cyrillic.woff2') format('woff2');
+	src: url('../fonts/trebuchet-ms/cyrillic.woff2') format('woff2');
 	unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 
@@ -73,7 +73,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 400;
-	src: url('../fonts/Trebuchet MS/greek.woff2') format('woff2');
+	src: url('../fonts/trebuchet-ms/greek.woff2') format('woff2');
 	unicode-range: U+1F00-1FFF;
 }
 
@@ -85,7 +85,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 400;
-	src: url('../fonts/Trebuchet MS/greek.woff2') format('woff2');
+	src: url('../fonts/trebuchet-ms/greek.woff2') format('woff2');
 	unicode-range: U+0370-03FF;
 }
 
@@ -97,7 +97,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 400;
-	src: url('../fonts/Trebuchet MS/latin-ext.woff2') format('woff2');
+	src: url('../fonts/trebuchet-ms/latin-ext.woff2') format('woff2');
 	unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
@@ -109,7 +109,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 400;
-	src: url('../fonts/Trebuchet MS/latin.woff2') format('woff2');
+	src: url('../fonts/trebuchet-ms/latin.woff2') format('woff2');
 	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
@@ -121,7 +121,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 700;
-	src: url('../fonts/Trebuchet MS/cyrillic700.woff2') format('woff2');
+	src: url('../fonts/trebuchet-ms/cyrillic700.woff2') format('woff2');
 	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 
@@ -133,7 +133,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 700;
-	src: url('../fonts/Trebuchet MS/cyrillic700.woff2') format('woff2');
+	src: url('../fonts/trebuchet-ms/cyrillic700.woff2') format('woff2');
 	unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 
@@ -145,7 +145,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 700;
-	src: url('../fonts/Trebuchet MS/greek700.woff2') format('woff2');
+	src: url('../fonts/trebuchet-ms/greek700.woff2') format('woff2');
 	unicode-range: U+1F00-1FFF;
 }
 
@@ -157,7 +157,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 700;
-	src: url('../fonts/Trebuchet MS/greek700.woff2') format('woff2');
+	src: url('../fonts/trebuchet-ms/greek700.woff2') format('woff2');
 	unicode-range: U+0370-03FF;
 }
 
@@ -169,7 +169,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 700;
-	src: url('../fonts/Trebuchet MS/latin-ext700.woff2') format('woff2');
+	src: url('../fonts/trebuchet-ms/latin-ext700.woff2') format('woff2');
 	unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
@@ -181,7 +181,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 700;
-	src: url('../fonts/Trebuchet MS/latin700.woff2') format('woff2');
+	src: url('../fonts/trebuchet-ms/latin700.woff2') format('woff2');
 	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
@@ -193,7 +193,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 100 900;
-	src: url('../fonts/Facon/facon.ttf') format('truetype');
+	src: url('../fonts/Facon/facon.woff2') format('woff2');
 }
 
 
@@ -203,15 +203,8 @@
 	font-family: IRANSans;
 	font-style: normal;
 	font-display: swap;
-	font-weight: bold;
-	src: url('../fonts/IRANSans/eot/IRANSansWeb_Bold.eot');
-	src: url('../fonts/IRANSans/eot/IRANSansWeb_Bold.eot?#iefix') format('embedded-opentype'),
-		/* IE6-8 */
-		url('../fonts/IRANSans/woff2/IRANSansWeb_Bold.woff2') format('woff2'),
-		/* FF39+, Chrome36+, Opera24+ */
-		url('../fonts/IRANSans/woff/IRANSansWeb_Bold.woff') format('woff'),
-		/* FF3.6+, IE9, Chrome6+, Saf5.1+ */
-		url('../fonts/IRANSans/ttf/IRANSansWeb_Bold.ttf') format('truetype');
+	font-weight: 700;
+	src: url('../fonts/IRANSans/woff2/IRANSansWeb_Bold.woff2') format('woff2');
 }
 
 @font-face {
@@ -219,14 +212,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 500;
-	src: url('../fonts/IRANSans/eot/IRANSansWeb_Medium.eot');
-	src: url('../fonts/IRANSans/eot/IRANSansWeb_Medium.eot?#iefix') format('embedded-opentype'),
-		/* IE6-8 */
-		url('../fonts/IRANSans/woff2/IRANSansWeb_Medium.woff2') format('woff2'),
-		/* FF39+, Chrome36+, Opera24+ */
-		url('../fonts/IRANSans/woff/IRANSansWeb_Medium.woff') format('woff'),
-		/* FF3.6+, IE9, Chrome6+, Saf5.1+ */
-		url('../fonts/IRANSans/ttf/IRANSansWeb_Medium.ttf') format('truetype');
+	src: url('../fonts/IRANSans/woff2/IRANSansWeb_Medium.woff2') format('woff2');
 }
 
 @font-face {
@@ -234,14 +220,7 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 300;
-	src: url('../fonts/IRANSans/eot/IRANSansWeb_Light.eot');
-	src: url('../fonts/IRANSans/eot/IRANSansWeb_Light.eot?#iefix') format('embedded-opentype'),
-		/* IE6-8 */
-		url('../fonts/IRANSans/woff2/IRANSansWeb_Light.woff2') format('woff2'),
-		/* FF39+, Chrome36+, Opera24+ */
-		url('../fonts/IRANSans/woff/IRANSansWeb_Light.woff') format('woff'),
-		/* FF3.6+, IE9, Chrome6+, Saf5.1+ */
-		url('../fonts/IRANSans/ttf/IRANSansWeb_Light.ttf') format('truetype');
+	src: url('../fonts/IRANSans/woff2/IRANSansWeb_Light.woff2') format('woff2');
 }
 
 @font-face {
@@ -249,29 +228,15 @@
 	font-style: normal;
 	font-display: swap;
 	font-weight: 200;
-	src: url('../fonts/IRANSans/eot/IRANSansWeb_UltraLight.eot');
-	src: url('../fonts/IRANSans/eot/IRANSansWeb_UltraLight.eot?#iefix') format('embedded-opentype'),
-		/* IE6-8 */
-		url('../fonts/IRANSans/woff2/IRANSansWeb_UltraLight.woff2') format('woff2'),
-		/* FF39+, Chrome36+, Opera24+ */
-		url('../fonts/IRANSans/woff/IRANSansWeb_UltraLight.woff') format('woff'),
-		/* FF3.6+, IE9, Chrome6+, Saf5.1+ */
-		url('../fonts/IRANSans/ttf/IRANSansWeb_UltraLight.ttf') format('truetype');
+	src: url('../fonts/IRANSans/woff2/IRANSansWeb_UltraLight.woff2') format('woff2');
 }
 
 @font-face {
 	font-family: IRANSans;
 	font-style: normal;
 	font-display: swap;
-	font-weight: normal;
-	src: url('../fonts/IRANSans/eot/IRANSansWeb.eot');
-	src: url('../fonts/IRANSans/eot/IRANSansWeb.eot?#iefix') format('embedded-opentype'),
-		/* IE6-8 */
-		url('../fonts/IRANSans/woff2/IRANSansWeb.woff2') format('woff2'),
-		/* FF39+, Chrome36+, Opera24+ */
-		url('../fonts/IRANSans/woff/IRANSansWeb.woff') format('woff'),
-		/* FF3.6+, IE9, Chrome6+, Saf5.1+ */
-		url('../fonts/IRANSans/ttf/IRANSansWeb.ttf') format('truetype');
+	font-weight: 400;
+	src: url('../fonts/IRANSans/woff2/IRANSansWeb.woff2') format('woff2');
 }
 
 
@@ -385,7 +350,7 @@ h5 {
 }
 
 a {
-	color: #348194;
+	color: #42A4BD;
 	text-decoration: none;
 	-webkit-transition: 0.2s opacity;
 	transition: 0.2s opacity;
@@ -396,7 +361,7 @@ a:focus {
 	text-decoration: none;
 	outline: none;
 	opacity: 0.8;
-	color: #348194;
+	color: #5894A3;
 }
 
 a:focus-visible,
@@ -423,6 +388,7 @@ ol {
 img {
 	max-width: 100%;
 	height: auto;
+	vertical-align: middle;
 }
 
 .persian {
@@ -466,8 +432,13 @@ img {
 	margin-bottom: 60px;
 }
 
+.section-header h1.title {
+	font-size: 36px;
+}
+
 .section-header img {
 	margin: auto;
+	width: auto;
 	height: 85px;
 	padding: 0 20px;
 }
@@ -504,7 +475,7 @@ img {
 .logo span {
 	letter-spacing: 4px;
 	font-size: 14px;
-	color: #348194;
+	color: #42A4BD;
 }
 
 .logo>a>img {
@@ -586,7 +557,7 @@ img {
 	pointer-events: none;
 }
 
-.members-img>img {
+.members-img img {
 	display: block;
 	margin-left: auto;
 	margin-right: auto;
@@ -660,7 +631,8 @@ img {
 	display: inline-block;
 }
 
-.members .members-content-solo h3 {
+.members .members-content-solo h3,
+.members .members-content-solo .member-label {
 	font-weight: bold;
 	color: #348194;
 	display: inline;
@@ -673,7 +645,7 @@ img {
 }
 
 .members .members-content-solo p {
-	color: #348194;
+	color: #42A4BD;
 	margin-top: 10px;
 	display: inline;
 }
@@ -706,7 +678,7 @@ img {
 	text-align: center;
 	background-color: transparent;
 	background-repeat: no-repeat;
-	color: #348194;
+	color: #42A4BD;
 	box-shadow: 1px 1px 1px #348194;
 	border: 1px solid rgba(52, 129, 148, 0.4);
 	border-radius: 50%;
@@ -759,7 +731,7 @@ img {
 	height: 58px;
 	line-height: 58px;
 	text-align: center;
-	color: #348194;
+	color: #42A4BD;
 	border-radius: 50%;
 	border: 1px inset #080D0F;
 	-webkit-transition: 0.1s ease-in-out;
@@ -830,6 +802,23 @@ img {
 	right: 0;
 	background-color: #080D0F;
 	z-index: 99999;
+	/* CSS-only fallback: fade out on its own if JS never runs */
+	-webkit-animation: preloader-hide 0.5s ease-out 4s forwards;
+	animation: preloader-hide 0.5s ease-out 4s forwards;
+}
+
+@-webkit-keyframes preloader-hide {
+	to {
+		opacity: 0;
+		visibility: hidden;
+	}
+}
+
+@keyframes preloader-hide {
+	to {
+		opacity: 0;
+		visibility: hidden;
+	}
 }
 
 .preloader {
@@ -1064,7 +1053,7 @@ img {
 	text-align: left;
 	margin: 0;
 	background-color: #080D0F;
-	color: #348194;
+	color: #42A4BD;
 	text-decoration: none;
 	text-transform: uppercase;
 	padding: 5px;
@@ -1075,9 +1064,10 @@ img {
 	opacity: 0.5;
 }
 
-.sticky-icon a:hover {
+.sticky-icon a:hover,
+.sticky-icon a:focus-visible {
 	transform: translate(-130px, 0px);
-	color: #348194;
+	color: #5894A3;
 	opacity: 1;
 }
 
@@ -1094,7 +1084,8 @@ img {
 	transition: all 0.5s;
 }
 
-.sticky-icon a:hover i {
+.sticky-icon a:hover i,
+.sticky-icon a:focus-visible i {
 	transform: rotate(360deg);
 	background-color: #348194;
 }
@@ -1125,7 +1116,8 @@ svg.aparat-icon.fa-lg {
 	transition: all 0.5s;
 }
 
-.sticky-icon a:hover svg.aparat-icon {
+.sticky-icon a:hover svg.aparat-icon,
+.sticky-icon a:focus-visible svg.aparat-icon {
 	transform: rotate(360deg);
 	background-color: #348194;
 }
@@ -1256,7 +1248,8 @@ svg.aparat-icon.fa-lg {
 	}
 
 	.has-dropdown>a:before {
-		font-family: 'FontAwesome', 'Font Awesome 6 Free', sans-serif;
+		font-family: 'Font Awesome 6 Free', sans-serif;
+		font-weight: 900;
 		content: "\f054";
 		font-size: 6px;
 		margin-left: 6px;
@@ -1310,7 +1303,8 @@ svg.aparat-icon.fa-lg {
 		border-top: none;
 	}
 
-	.has-dropdown:hover>.dropdown {
+	.has-dropdown:hover>.dropdown,
+	.has-dropdown:focus-within>.dropdown {
 		opacity: 1;
 		visibility: visible;
 		-webkit-transform: translateY(0px) translateX(50%);
@@ -1318,7 +1312,8 @@ svg.aparat-icon.fa-lg {
 		transform: translateY(0px) translateX(50%);
 	}
 
-	.has-dropdown:hover>a:before {
+	.has-dropdown:hover>a:before,
+	.has-dropdown:focus-within>a:before {
 		-webkit-transform: rotate(0deg);
 		-ms-transform: rotate(0deg);
 		transform: rotate(0deg);
@@ -1349,6 +1344,7 @@ svg.aparat-icon.fa-lg {
 		box-shadow: 0 80px 0 0 #080D0F;
 		max-width: 250px;
 		width: 0;
+		visibility: hidden;
 		-webkit-transform: translateX(100%);
 		-ms-transform: translateX(100%);
 		transform: translateX(100%);
@@ -1360,6 +1356,7 @@ svg.aparat-icon.fa-lg {
 	}
 
 	#nav.open .main-nav {
+		visibility: visible;
 		-webkit-transform: translateX(0%);
 		-ms-transform: translateX(0%);
 		transform: translateX(0%);
@@ -1390,7 +1387,8 @@ svg.aparat-icon.fa-lg {
 
 	.has-dropdown>a:after {
 		content: "\f054";
-		font-family: 'FontAwesome', 'Font Awesome 6 Free', sans-serif;
+		font-family: 'Font Awesome 6 Free', sans-serif;
+		font-weight: 900;
 		float: right;
 		-webkit-transition: 0.2s -webkit-transform;
 		transition: 0.2s transform;
@@ -1612,6 +1610,14 @@ svg.aparat-icon.fa-lg {
 		font-size: 28px;
 	}
 
+	.section-header h1.title {
+		font-size: 28px;
+	}
+
+	.logo p {
+		letter-spacing: 3px;
+	}
+
 	body {
 		font-size: 16px;
 	}
@@ -1665,4 +1671,73 @@ svg.aparat-icon.fa-lg {
 	padding: 14px 34px;
 	font-size: 18px;
 	margin-top: 20px;
+}
+
+
+/* -- Utility classes (formerly inline style attributes) -- */
+
+.member-half {
+	flex: 50%;
+}
+
+.members .members-content-solo.solo-center {
+	text-align: center;
+}
+
+.stream-row {
+	padding-top: 65px;
+}
+
+.members .members-content-solo .iframe-ratio {
+	display: block;
+	padding-top: 57%;
+}
+
+.staff-section {
+	padding-top: 125px;
+}
+
+.solo-block {
+	display: block;
+}
+
+.members .members-content-solo.apply-content {
+	text-align: right;
+}
+
+.apply-heading {
+	font-size: 20px;
+}
+
+.apply-text {
+	font-size: 16px;
+	line-height: 2;
+}
+
+.members .members-content-solo .apply-pink {
+	color: #FF9999;
+}
+
+.apply-pink-lh {
+	line-height: 2;
+	color: #FF9999;
+}
+
+.apply-lh2 {
+	line-height: 2;
+}
+
+.apply-list {
+	font-size: 16px;
+	padding-right: 18px;
+	line-height: 2;
+}
+
+.apply-link {
+	color: #5894A3;
+}
+
+.members .members-content-solo .apply-updated {
+	text-align: center;
+	display: block;
 }
