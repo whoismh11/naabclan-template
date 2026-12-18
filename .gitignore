@@ -9,3 +9,6 @@ desktop.ini
 
 # Logs
 *.log
+
+# Build output (upload contents to host)
+dist/
